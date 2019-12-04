@@ -2,4 +2,4 @@
 
 [ITAE Asset Sheet (pop-up tracking spreadsheet)](https://docs.google.com/spreadsheets/d/1AnsFEv8lzNcs7HYAsg7fLzf9nehrcpLGydxWNiBgNw8/edit?usp=sharing)
 
-[Assembly Bill of Materials](https://docs.google.com/spreadsheets/d/1XswFotyNZxlcIvN7_1TF0JW9vSwcmAjj/edit#gid=1674652814)
+[Assembly Bill of Materials](https://docs.google.com/spreadsheets/d/1s-BnRDBp3ObuoZac4zzsaXR0cVNUrRyIGaXFTmZI_kE/edit#gid=1890452817)
