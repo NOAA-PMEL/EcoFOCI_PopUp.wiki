@@ -1,8 +1,11 @@
 SST Sensing Technology Webinar, Luminox Optical Oxygen Sensing
 https://www.youtube.com/watch?v=cAyC4Tb78nE
 
-LuminOx Interface Board
-https://www.mouser.com/datasheet/2/973/DS0059rev3_LOX-EVB-1590422.pdf
+RINKO series ARO-FT DO sensor ($4,500, sold by Rockland Scientific)
+https://www.jfe-advantech.co.jp/eng/ocean/rinko/rinko-ft.html
 
-SST Sensors unit prices on Mouser
-https://www.mouser.com/SST-Sensing/Sensors/Environmental-Sensors/_/N-axfl1?P=1y8dmrj
+STARR ODDI Mini CTD online
+https://www.star-oddi.com/products/data-loggers/conductivity-salinity-sensor
+
+LoTUS, KTH Stockholm, Sweden pressure and temperature glacial "pop-up"
+http://www.lotussensing.com/
